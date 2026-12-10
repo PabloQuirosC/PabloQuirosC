@@ -1,26 +1,33 @@
 <div align="center">
 
-# 👋 Hola, soy Pablo Quirós Cortés
+<!-- Header animado con olas -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:00D1FF&height=210&section=header&text=Pablo%20Quir%C3%B3s%20Cort%C3%A9s&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Ingeniero%20de%20Sistemas%20%7C%20FastAPI%20%E2%80%A2%20React%20%E2%80%A2%20TypeScript&descAlignY=64&descSize=17" alt="Header Pablo Quirós Cortés" />
 
-### Full-Stack Developer | Ingeniero de Sistemas | FastAPI | React | TypeScript
+<!-- Typing SVG animado -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00D1FF&center=true&vCenter=true&multiline=false&width=850&lines=%3E_+Full-Stack+Developer+%7C+%2B8+a%C3%B1os+en+TI;%3E_+React+18+%2B+TypeScript+%2B+Tailwind+CSS;%3E_+Python+%2B+FastAPI+%2B+Clean+Architecture;%3E_+Oracle+%7C+SQL+Server+%7C+PostgreSQL+%7C+MySQL;%3E_+Construyendo+sistemas+escalables+y+listos+para+producci%C3%B3n" alt="Typing SVG" />
+</a>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3500&pause=1000&color=00D1FF&center=true&vCenter=true&width=850&lines=Full-Stack+Developer;React+%2B+TypeScript;FastAPI+%2B+Clean+Architecture;Database+Design+%26+SQL+Optimization;Building+Scalable+Systems)](https://git.io/typing-svg)
+<br />
 
-Ingeniero de Sistemas con más de 8 años de trayectoria en soporte técnico, análisis de sistemas, automatización de procesos y desarrollo de software Full-Stack.
-
+Ingeniero de Sistemas con más de **8 años de trayectoria** en soporte técnico, análisis de sistemas, automatización de procesos y desarrollo de software **Full-Stack**.  
 Construyo aplicaciones escalables, APIs REST robustas y soluciones orientadas a datos, aplicando buenas prácticas de arquitectura, seguridad y calidad de software.
 
 <br />
 
+<!-- Badges sociales -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablo-andres-quiros-cortes-5a5b53238)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pablo.qcortes@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PabloQuirosC)
+![Visitas](https://komarev.com/ghpvc/?username=PabloQuirosC&style=for-the-badge&color=00D1FF&label=VISITAS)
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:00D1FF,100:0F172A&height=2" alt="divider" />
 
 ## 🚀 Perfil profesional
+
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="330" alt="Developer coding animation" />
 
 - 💻 Desarrollo Full-Stack con **Python, FastAPI, React, TypeScript, HTML, CSS y JavaScript**
 - 🔌 Diseño e integración de **APIs REST**
@@ -31,15 +38,40 @@ Construyo aplicaciones escalables, APIs REST robustas y soluciones orientadas a 
 - 🧪 Pruebas unitarias, de integración y end-to-end
 - 📈 Enfoque en rendimiento, observabilidad, mantenibilidad y mejora continua
 
----
+<br clear="right" />
+
+```ts
+const pablo = {
+  rol: "Full-Stack Developer & Ingeniero de Sistemas",
+  ubicacion: "San José, Costa Rica 🇨🇷",
+  experienciaTI: "+10 años",
+  enfoque: [
+    "APIs REST escalables con Python & FastAPI",
+    "Interfaces modernas con React & TypeScript",
+    "Modelado y optimización SQL / NoSQL",
+    "Clean Architecture, Repository Pattern & CI/CD",
+  ],
+  disponiblePara: ["Full-Time", "Freelance", "Consultoría Técnica"],
+};
+```
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:00D1FF,100:0F172A&height=2" alt="divider" />
 
 ## 🧠 Stack tecnológico
 
-### 🎨 Frontend avanzado
+<div align="center">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,vite,tailwind,html,css&theme=dark" alt="React, TypeScript, JavaScript, Vite, Tailwind, HTML y CSS" />
-</p>
+<img src="https://skillicons.dev/icons?i=react,ts,js,vite,tailwind,html,css,python,fastapi&theme=dark&perline=9" alt="Frontend y Backend" />
+<br />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,docker,git,githubactions,linux,vercel&theme=dark&perline=9" alt="Bases de datos y DevOps" />
+
+</div>
+
+<br />
+
+<details open>
+<summary><b>🎨 Frontend avanzado</b></summary>
+<br />
 
 <p align="center">
   <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query" />
@@ -54,21 +86,16 @@ Construyo aplicaciones escalables, APIs REST robustas y soluciones orientadas a 
 - **Tailwind CSS + Radix UI:** interfaces accesibles, responsive, dark mode y theming
 - **React Router v6:** rutas anidadas, lazy loading y rutas protegidas
 
----
+</details>
 
-### ⚙️ Backend y APIs
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi&theme=dark" alt="Python y FastAPI" />
-</p>
+<details open>
+<summary><b>⚙️ Backend y APIs</b></summary>
+<br />
 
 <p align="center">
   <img src="https://img.shields.io/badge/SQLAlchemy-2.0-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy 2.0" />
   <img src="https://img.shields.io/badge/Alembic-Migrations-6BA81E?style=for-the-badge" alt="Alembic" />
   <img src="https://img.shields.io/badge/Pydantic-v2-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic v2" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/JWT-Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
   <img src="https://img.shields.io/badge/OAuth_2.0-Authorization-3C66DC?style=for-the-badge&logo=auth0&logoColor=white" alt="OAuth 2.0" />
   <img src="https://img.shields.io/badge/OpenAPI-Documentation-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI" />
@@ -80,49 +107,33 @@ Construyo aplicaciones escalables, APIs REST robustas y soluciones orientadas a 
 - **Seguridad:** JWT, OAuth2, RBAC, rate limiting y protección CSRF
 - **Observabilidad:** structured logging, health checks, métricas y seguimiento de errores
 
----
+</details>
 
-### 🗄️ Bases de datos
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite&theme=dark" alt="PostgreSQL, MySQL, MongoDB y SQLite" />
-</p>
+<details>
+<summary><b>🗄️ Bases de datos (SQL & NoSQL)</b></summary>
+<br />
 
 <p align="center">
   <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Oracle_SQL_Developer-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQL Developer" />
 </p>
 
-#### Motores y herramientas
-
 - **Oracle / Oracle SQL Developer:** gestión, modelado y consultas en entornos empresariales
 - **Microsoft SQL Server:** administración de datos, consultas y soporte a procesos internos
-- **MySQL:** diseño de esquemas, relaciones, índices y optimización de consultas
-- **PostgreSQL:** modelado relacional, constraints, migraciones y consultas avanzadas
-- **MongoDB:** modelado documental y gestión de datos NoSQL
-- **SQLite:** persistencia local, prototipos y aplicaciones ligeras
+- **MySQL & PostgreSQL:** diseño de esquemas, constraints, índices, migraciones y optimización de consultas
+- **MongoDB & SQLite:** modelado documental NoSQL, persistencia local y prototipos
+- **Experiencia aplicada:** optimización SQL, transacciones, automatización de procesos de datos, migraciones versionadas, seeds e integración con APIs REST
 
-#### Experiencia aplicada
+</details>
 
-- Gestión y modelado profesional de bases de datos **Oracle, Microsoft SQL Server y MySQL**
-- Diseño de esquemas para aplicaciones web y procesos empresariales
-- Optimización de consultas SQL y análisis de rendimiento
-- Manejo de índices, constraints, relaciones y transacciones
-- Automatización de procesos operativos relacionados con datos
-- Migraciones versionadas, seeds y control de cambios de esquema
-- Integración de bases de datos con APIs REST y aplicaciones Full-Stack
-
----
-
-### 🏗️ Arquitectura de software
+<details>
+<summary><b>🏗️ Arquitectura de software</b></summary>
+<br />
 
 <p align="center">
   <img src="https://img.shields.io/badge/Clean_Architecture-0F172A?style=for-the-badge" alt="Clean Architecture" />
@@ -134,16 +145,14 @@ Construyo aplicaciones escalables, APIs REST robustas y soluciones orientadas a 
 - **Repository Pattern:** persistencia desacoplada, testabilidad y transacciones explícitas
 - **Diseño de datos:** normalización, denormalización estratégica y evolución controlada
 
----
+</details>
 
-### 🚀 DevOps y calidad
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,vercel&theme=dark" alt="Docker, Git, GitHub Actions, Linux y Vercel" />
-</p>
+<details>
+<summary><b>🚀 DevOps, Testing y Calidad</b></summary>
+<br />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vitest&theme=dark" alt="Vitest" />
+  <img src="https://skillicons.dev/icons?i=vitest&theme=dark" alt="Vitest" height="28" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
   <img src="https://img.shields.io/badge/Testcontainers-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Testcontainers" />
 </p>
@@ -153,66 +162,79 @@ Construyo aplicaciones escalables, APIs REST robustas y soluciones orientadas a 
 - **Testing:** Vitest, Testcontainers y Playwright
 - **Calidad:** ESLint, Prettier, TypeScript Strict, Husky y Conventional Commits
 
----
+</details>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:00D1FF,100:0F172A&height=2" alt="divider" />
 
 ## 💼 Experiencia profesional
 
-### Desarrollador de Aplicaciones | Claro Costa Rica
+<details open>
+<summary><b>🔹 Desarrollador de Aplicaciones | Claro Costa Rica</b> — <i>Nov 2025 – Ago 2026</i></summary>
+<br />
 
-**Noviembre 2025 – Agosto 2026 · San José, Costa Rica**
-
+*San José, Costa Rica*
 - Desarrollo de aplicaciones web escalables como Full-Stack Developer
-- Backend con **Python y FastAPI**
-- Frontend con **React, HTML, CSS y JavaScript**
-- Diseño e integración de **APIs REST**
-- Desarrollo de interfaces responsivas orientadas al rendimiento
-- Gestión y modelado de **Oracle, Microsoft SQL Server y MySQL**
-- Diseño de esquemas y optimización de consultas SQL
+- Backend con **Python y FastAPI** | Frontend con **React, HTML, CSS y JavaScript**
+- Diseño e integración de **APIs REST** e interfaces responsivas orientadas al rendimiento
+- Gestión, modelado y optimización SQL en **Oracle, Microsoft SQL Server y MySQL**
 
-### Analista de Sistemas B | Claro Costa Rica
+</details>
 
-**Septiembre 2024 – Noviembre 2025 · Pavas, San José, Costa Rica**
+<details>
+<summary><b>🔹 Analista de Sistemas B | Claro Costa Rica</b> — <i>Sep 2024 – Nov 2025</i></summary>
+<br />
 
+*Pavas, San José, Costa Rica*
 - Análisis, soporte y configuración de sistemas para procesos internos de TI
 - Gestión de bases de datos y automatización de procesos operativos
 - Resolución y seguimiento de incidencias
 
-### Analista de Sistemas C | Claro Costa Rica
+</details>
 
-**Septiembre 2022 – Septiembre 2024 · Pavas, San José, Costa Rica**
+<details>
+<summary><b>🔹 Analista de Sistemas C | Claro Costa Rica</b> — <i>Sep 2022 – Sep 2024</i></summary>
+<br />
 
+*Pavas, San José, Costa Rica*
 - Manejo de bases de datos, automatización de procesos y programación
 - Análisis y validación de procedimientos del área de TI
 - Soporte a procesos y plataformas internas
 
-### Especialista en Soporte Técnico | Claro Costa Rica
+</details>
 
-**Mayo 2018 – Septiembre 2022 · Pavas, San José, Costa Rica**
+<details>
+<summary><b>🔹 Especialista en Soporte Técnico | Claro Costa Rica</b> — <i>May 2018 – Sep 2022</i></summary>
+<br />
 
+*Pavas, San José, Costa Rica*
 - Resolución de problemas de hardware y software
 - Copias de seguridad y soporte a usuarios internos
 - Validación de procedimientos de TI y administración de Active Directory
 
-### Soporte de Tecnología | Huawei
+</details>
 
-**Febrero 2015 – 2018 · Cartago, Costa Rica**
+<details>
+<summary><b>🔹 Soporte de Tecnología | Huawei</b> — <i>Feb 2015 – 2018</i></summary>
+<br />
 
+*Cartago, Costa Rica*
 - Promoción de productos tecnológicos y gestión del ciclo de ventas
 - Actualización de software y servicio posventa
 
----
+</details>
 
-## 🎓 Formación académica
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:00D1FF,100:0F172A&height=2" alt="divider" />
 
-- **Licenciatura en Ingeniería de Sistemas Computacionales** | Universidad Tecnológica, 2024 – 2026
-- **Ingeniería de Sistemas** | Universidad Americana, 2016 – 2022
+## 🎓 Formación académica y certificaciones
 
-### Certificaciones y cursos
+| Título / Certificación | Institución | Periodo |
+| :--- | :--- | :--- |
+| 🎓 **Licenciatura en Ingeniería de Sistemas Computacionales** | Universidad Tecnológica | 2024 – 2026 |
+| 🎓 **Ingeniería de Sistemas** | Universidad Americana | 2016 – 2022 |
+| 📜 **Scrum Fundamentals** | CertiProf | 2022 |
+| 📜 **CCNA Routing and Switching** | Cisco Networking Academy | — |
 
-- **Scrum Fundamentals** | CertiProf, 2022
-- **CCNA Routing and Switching** | Cisco Networking Academy
-
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:00D1FF,100:0F172A&height=2" alt="divider" />
 
 ## 🎯 Principios profesionales
 
@@ -225,59 +247,47 @@ Construyo aplicaciones escalables, APIs REST robustas y soluciones orientadas a 
 | 🧪 **Calidad continua** | Validar cambios mediante pruebas y automatización |
 | 📈 **Escalabilidad** | Diseñar sistemas preparados para crecer |
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:00D1FF,100:0F172A&height=2" alt="divider" />
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://ghstats.dev/api/card?username=PabloQuirosC&theme=ocean&hide_border=true&hide_title=true&border_radius=7.5" alt="Estadísticas de GitHub de PabloQuirosC" />
-
+<img src="https://ghstats.dev/api/card?username=PabloQuirosC&theme=ocean&hide_border=true&hide_title=true&border_radius=7.5" alt="Estadísticas de GitHub" />
 <br />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=PabloQuirosC&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
+<br />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PabloQuirosC&theme=tokyo-night&bg_color=0d1117&color=00D1FF&line=00D1FF&point=ffffff&area=true&hide_border=true" alt="Gráfico de actividad de GitHub" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=PabloQuirosC&theme=tokyonight&hide_border=true" alt="Racha de contribuciones de GitHub de PabloQuirosC" />
+<!-- Descomenta este bloque una vez que corras el workflow de la serpiente -->
+<!--
+<br />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PabloQuirosC/PabloQuirosC/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PabloQuirosC/PabloQuirosC/output/github-contribution-grid-snake.svg" />
+  <img alt="Animación de contribuciones de GitHub" src="https://raw.githubusercontent.com/PabloQuirosC/PabloQuirosC/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+-->
 
 </div>
 
----
-
-## 🛠️ Tecnologías principales
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,vite,tailwind,python,fastapi&theme=dark&perline=7" alt="Tecnologías de frontend y backend" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,docker,git,githubactions,linux,vercel&theme=dark&perline=9" alt="Tecnologías de datos y DevOps" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
-</p>
-
----
-
-## 🌎 Conectemos
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/pablo-andres-quiros-cortes-5a5b53238"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:pablo.qcortes@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo electrónico" /></a>
-  <a href="https://github.com/PabloQuirosC"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:00D1FF,100:0F172A&height=2" alt="divider" />
 
 <div align="center">
 
-### 💼 Disponible para oportunidades
+### 🌎 Conectemos
 
-**Full-Time · Freelance · Consultoría Técnica**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablo-andres-quiros-cortes-5a5b53238)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pablo.qcortes@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PabloQuirosC)
 
-<img src="https://komarev.com/ghpvc/?username=PabloQuirosC&style=for-the-badge&color=0e75b6&label=VISITAS+AL+PERFIL" alt="Visitas al perfil" />
+<br />
 
-<br /><br />
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=%F0%9F%92%BC+Disponible+para+Full-Time+%C2%B7+Freelance+%C2%B7+Consultor%C3%ADa;%E2%9A%A1+%C2%A1Hablemos+sobre+tu+pr%C3%B3ximo+proyecto!" alt="Disponibilidad" />
+</a>
 
-### ⚡ Construyendo software escalable, mantenible y preparado para producción
+<!-- Footer animado con olas -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D1FF,50:0284C7,100:0F172A&height=120&section=footer&text=Construyendo%20software%20escalable%20y%20preparado%20para%20producci%C3%B3n&fontSize=17&fontColor=ffffff&fontAlignY=68&animation=twinkling" alt="Footer Pablo Quirós Cortés" />
 
 </div>
