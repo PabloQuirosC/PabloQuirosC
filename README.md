@@ -44,7 +44,7 @@ Construyo aplicaciones escalables, APIs REST robustas y soluciones orientadas a 
 const pablo = {
   rol: "Full-Stack Developer & Ingeniero de Sistemas",
   ubicacion: "San José, Costa Rica 🇨🇷",
-  experienciaTI: "+10 años",
+  experienciaTI: "+8 años",
   enfoque: [
     "APIs REST escalables con Python & FastAPI",
     "Interfaces modernas con React & TypeScript",
@@ -253,21 +253,26 @@ const pablo = {
 
 <div align="center">
 
-<img src="https://ghstats.dev/api/card?username=PabloQuirosC&theme=ocean&hide_border=true&hide_title=true&border_radius=7.5" alt="Estadísticas de GitHub" />
+<img height="180em" src="https://github-stats-extended.vercel.app/api?username=PabloQuirosC&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00D1FF&icon_color=00D1FF" alt="Estadísticas de GitHub" />
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=PabloQuirosC&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00D1FF" alt="Lenguajes más usados" />
+
 <br />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=PabloQuirosC&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=PabloQuirosC&theme=tokyonight&hide_border=true&background=0d1117&ring=00D1FF&fire=00D1FF&currStreakLabel=00D1FF" alt="Racha de contribuciones" />
+
 <br />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PabloQuirosC&theme=tokyo-night&bg_color=0d1117&color=00D1FF&line=00D1FF&point=ffffff&area=true&hide_border=true" alt="Gráfico de actividad de GitHub" />
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=PabloQuirosC&theme=tokyo-night&bg_color=0d1117&color=00D1FF&line=00D1FF&point=ffffff&area=true&hide_border=true" alt="Gráfico de actividad de GitHub" />
 
 <!-- Descomenta este bloque una vez que corras el workflow de la serpiente -->
-<!--
+
 <br />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PabloQuirosC/PabloQuirosC/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PabloQuirosC/PabloQuirosC/output/github-contribution-grid-snake.svg" />
   <img alt="Animación de contribuciones de GitHub" src="https://raw.githubusercontent.com/PabloQuirosC/PabloQuirosC/output/github-contribution-grid-snake-dark.svg" />
 </picture>
--->
+
 
 </div>
 
